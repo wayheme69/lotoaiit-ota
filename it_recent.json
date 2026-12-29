@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T21:22:38Z",
+ "updated": "2026-12-29T03:04:25Z",
  "superenalotto": {
   "draws": [
+   {
+    "date": "2026-12-28",
+    "concorso": 207,
+    "numbers": [
+     10,
+     18,
+     60,
+     65,
+     85,
+     89
+    ],
+    "jolly": 86
+   },
    {
     "date": "2026-12-24",
     "concorso": 206,
@@ -144,24 +157,11 @@
      67
     ],
     "jolly": 53
-   },
-   {
-    "date": "2026-12-05",
-    "concorso": 195,
-    "numbers": [
-     3,
-     4,
-     21,
-     26,
-     67,
-     79
-    ],
-    "jolly": 41
    }
   ],
   "next": {
-   "date": "2026-12-28",
-   "jackpot_eur": 73200000
+   "date": "2026-12-29",
+   "jackpot_eur": 74100000
   }
  },
  "eurojackpot": {
